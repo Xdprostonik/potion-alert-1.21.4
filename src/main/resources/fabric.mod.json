@@ -3,25 +3,22 @@
 	"id": "potion-alert",
 	"version": "${version}",
 	"name": "Potion Alert",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "Клиентский мод: за 5 секунд до конца действия Силы или Скорости проигрывает ваш собственный звук из config/potion-alert/sounds/.",
 	"authors": [
 		"Me!"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "https://github.com/",
+		"sources": "https://github.com/"
 	},
 	"license": "CC0-1.0",
 	"icon": "assets/potion-alert/icon.png",
-	"environment": "*",
+	"environment": "client",
 	"entrypoints": {
-		"main": [
+		"client": [
 			"com.example.potionalert.PotionAlert"
 		]
 	},
-	"mixins": [
-		"potion-alert.mixins.json"
-	],
 	"depends": {
 		"fabricloader": ">=0.20.1",
 		"minecraft": "~1.21.4",

@@ -38,3 +38,13 @@ hs_err_*.log
 replay_*.log
 *.hprof
 *.jfr
+
+# локальные настройки игры / мода (не коммитим!)
+run/
+config/
+.options.txt
+local.properties
+
+# собранные артефакты (релизы — через GitHub Releases, не через git)
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
